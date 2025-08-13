@@ -1,0 +1,40 @@
+{
+  "name": "neo-design-patterns-hw-01",
+  "version": "1.0.0",
+  "description": "This task models a small system using key OOP principles — encapsulation, composition, inheritance, and polymorphism — within a coherent, real-world context.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "@typescript-eslint/eslint-plugin": "^8.39.1",
+    "@typescript-eslint/parser": "^8.39.1",
+    "eslint": "^9.33.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "acorn-walk": "^8.3.4",
+    "arg": "^4.1.3",
+    "create-require": "^1.1.1",
+    "diff": "^4.0.2",
+    "make-error": "^1.3.6",
+    "undici-types": "^7.8.0",
+    "v8-compile-cache-lib": "^3.0.1",
+    "yn": "^3.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PolinaPetrenko/neo-design-patterns-hw-01.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PolinaPetrenko/neo-design-patterns-hw-01/issues"
+  },
+  "homepage": "https://github.com/PolinaPetrenko/neo-design-patterns-hw-01#readme"
+}
